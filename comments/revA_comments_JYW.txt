@@ -1,0 +1,19 @@
+Hi Jia. At a high level overview, I cleaned up the schematic in my backcheck folder, but I didn't get around connecting some of the connections you made on your iteration. Feel free to work off of my schematic or copying it over to yours, your choice. If working off of mine, make sure to reconnect missing connections.
+
+I've added some redlining to aid with your revision, feel free to delete red text once implemented or choose to defer to your own best judgment.
+
+A list of approved components, indicated by Approved [A], Pending [P], Denied [D], Missing [M]:
+- STM32F303RETX < STM32F303RET6 [A]
+- CRYSTAL OSCILLATOR, HSE 8MHZ [P]
+	NEED LCSC PART, FIND CAPACITANCE TO CALCULATE C1, C2 VALUES
+- CRYSTAL OSCILLATOR, LSE 32.768KHZ [M]
+	FIND LOW SPEED CRYSTAL MATCHING STM32 REQUIREMENTS
+- ADXL357 [A]
+	DOUBLE CHECK MY SCHEMATIC, SYMBOL. SYMBOL SLIGHTLY MODIFIED FROM PREVIOUS ITERATION
+- LM2576HVS-3.3 [P]
+	JUSTIFICATION OF USE OF PART NEEDED
+- ST-LINK CONNECTOR [P]
+	I SWITCHED IT OVER TO A JTAG CONNECTOR, SHOULD STILL HAVE SWD FUNCTIONALITY BUT MAY WANT TO DOUBLE CHECK
+- SD CARD RECEPTACLE [P]
+	NEED TO MAKE SURE CONNECTIONS ARE RIGHT. CONSIDER READING SD CARD SPEC OR FINDING WORKING GITHUB DESIGNS TO COPY. CONSIDER ADDING ESD PROTECTION AND EXTERNAL PULLUP RESISTORS, THOUGH I BELIEVE STM32 MCU HAS INTERNAL PULLUPS AND ESD PROTECTION.
+
